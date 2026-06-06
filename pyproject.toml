@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fin-metrics-abhishek"
+version = "1.0.0"
+authors = [
+  { name="Abhishek Patel", email="your.email@example.com" },
+]
+description = "A free, production-ready machine learning package for quantitative market prediction using Polars and SHAP."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "yfinance>=0.2.40",
+    "polars>=1.0.0",
+    "scikit-learn>=1.4.0",
+    "shap>=0.45.0",
+    "pandas>=2.0.0"
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
